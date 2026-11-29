@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Mother's Day!</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    color: #702333;
+    background: linear-gradient(
+        135deg,
+        #ffb3b8,
+        #ed6878,
+        #c93650,
+        #ff9ca8
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    overflow-x: hidden;
+}
+
+main {
+    width: 100%;
+    max-width: 850px;
+    padding: 45px 30px;
+    text-align: center;
+    background: #fff7f5;
+    border-radius: 30px;
+    box-shadow: 0 20px 60px #751b3540;
+    border: 2px solid white;
+}
+
+.eyebrow {
+    font-size: 14px;
+    letter-spacing: 4px;
+    color: #b44858;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: clamp(38px, 7vw, 70px);
+    color: #a52f43;
+    margin: 20px 0;
+}
+
+.bouquet {
+    font-size: 90px;
+    margin: 15px;
+}
+
+.subtitle {
+    font-size: 22px;
+    line-height: 1.6;
+    color: #7d3d49;
+}
+
+.line {
+    width: 100px;
+    height: 3px;
+    background: #d96a78;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+.message {
+    font-size: 19px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 35px;
+}
+
+button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 30px;
+    background: #b9364c;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #92263b;
+    transform: translateY(-4px);
+}
+
+.secondary {
+    background: #f3c4c8;
+    color: #8f293d;
+}
+
+#note {
+    display: none;
+    margin: 25px auto 0;
+    padding: 22px;
+    max-width: 650px;
+    background: #ffeaeb;
+    border: 1px solid #edb5bb;
+    border-radius: 20px;
+    font-size: 19px;
+    line-height: 1.7;
+    animation: appear 0.4s;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+footer {
+    margin-top: 35px;
+    color: #a84e5d;
+    font-size: 15px;
+}
+
+.heart {
+    color: #d93659;
+}
+
+.floating {
+    position: fixed;
+    font-size: 28px;
+    opacity: 0.6;
+    animation: float 6s infinite ease-in-out;
+    pointer-events: none;
+}
+
+.f1 { top: 10%; left: 8%; }
+.f2 { top: 20%; right: 8%; animation-delay: 1s; }
+.f3 { bottom: 15%; left: 12%; animation-delay: 2s; }
+.f4 { bottom: 10%; right: 10%; animation-delay: 3s; }
+
+@keyframes float {
+    50% {
+        transform: translateY(-20px) rotate(15deg);
+    }
+}
+
+@media(max-width: 550px) {
+    main {
+        padding: 30px 18px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="floating f1">🌹</div>
+<div class="floating f2">💗</div>
+<div class="floating f3">🌸</div>
+<div class="floating f4">❤️</div>
+
+<main>
+
+    <div class="eyebrow">
+        To the Most Special Person
+    </div>
+
+    <div class="bouquet">💐</div>
+
+    <h1>Happy Mother's Day!</h1>
+
+    <p class="subtitle">
+        Mom, this little website is for you,
+        with all my love and gratitude.
+    </p>
+
+    <div class="line"></div>
+
+    <p class="message">
+        Thank you for your care, kindness,
+        support, and for always being there.
+
+        May every day bring you joy, smiles,
+        lovely surprises, and countless reasons
+        to be happy!
+
+        <br><br>
+
+        <strong>I love you so much!</strong>
+        <span class="heart">♥</span>
+    </p>
+
+    <div class="buttons">
+        <button onclick="showNote(0)">
+            🌷 Click the Flower
+        </button>
+
+        <button class="secondary" onclick="showNote(1)">
+            💌 Another Wish
+        </button>
+
+        <button class="secondary" onclick="showNote(2)">
+            ❤️ Secret Message
+        </button>
+    </div>
+
+    <div id="note"></div>
+
+    <footer>
+        With love, for the best mom
+        <span class="heart">♥</span>
+    </footer>
+
+</main>
+
+<script>
+
+const notes = [
+    "May the most beautiful flowers always bloom in your life. You deserve all the wonderful things! 🌹🌼",
+
+    "I wish you good health, fulfilled dreams, sunny days, and plenty of time for yourself. ☀️",
+
+    "Mom, you are the closest person to my heart. Thank you for every kind word, every hug, and your big heart. I love you so, so much! 💖"
+];
+
+function showNote(index) {
+    const box = document.getElementById("note");
+
+    box.innerHTML = notes[index];
+    box.style.display = "block";
+}
+
+</script>
+
+</body>
+</html>
