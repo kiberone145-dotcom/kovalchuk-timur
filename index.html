@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Mother's Day!</title>
+<title>С Днём матери!</title>
 
 <style>
 * {
@@ -26,7 +26,6 @@ body {
     justify-content: center;
     align-items: center;
     padding: 25px;
-    overflow-x: hidden;
 }
 
 main {
@@ -37,14 +36,12 @@ main {
     background: #fff7f5;
     border-radius: 30px;
     box-shadow: 0 20px 60px #751b3540;
-    border: 2px solid white;
 }
 
 .eyebrow {
     font-size: 14px;
-    letter-spacing: 4px;
+    letter-spacing: 3px;
     color: #b44858;
-    text-transform: uppercase;
 }
 
 h1 {
@@ -61,7 +58,6 @@ h1 {
 .subtitle {
     font-size: 22px;
     line-height: 1.6;
-    color: #7d3d49;
 }
 
 .line {
@@ -69,7 +65,6 @@ h1 {
     height: 3px;
     background: #d96a78;
     margin: 25px auto;
-    border-radius: 10px;
 }
 
 .message {
@@ -114,7 +109,6 @@ button:hover {
     padding: 22px;
     max-width: 650px;
     background: #ffeaeb;
-    border: 1px solid #edb5bb;
     border-radius: 20px;
     font-size: 19px;
     line-height: 1.7;
@@ -151,9 +145,9 @@ footer {
 }
 
 .f1 { top: 10%; left: 8%; }
-.f2 { top: 20%; right: 8%; animation-delay: 1s; }
-.f3 { bottom: 15%; left: 12%; animation-delay: 2s; }
-.f4 { bottom: 10%; right: 10%; animation-delay: 3s; }
+.f2 { top: 20%; right: 8%; }
+.f3 { bottom: 15%; left: 12%; }
+.f4 { bottom: 10%; right: 10%; }
 
 @keyframes float {
     50% {
@@ -183,52 +177,54 @@ footer {
 <main>
 
     <div class="eyebrow">
-        To the Most Special Person
+        САМОМУ ДОРОГОМУ ЧЕЛОВЕКУ
     </div>
 
     <div class="bouquet">💐</div>
 
-    <h1>Happy Mother's Day!</h1>
+    <h1>С Днём матери!</h1>
 
     <p class="subtitle">
-        Mom, this little website is for you,
-        with all my love and gratitude.
+        Мамочка, эта открытка создана специально для тебя!
+        С огромной любовью и благодарностью.
     </p>
 
     <div class="line"></div>
 
     <p class="message">
-        Thank you for your care, kindness,
-        support, and for always being there.
+        Спасибо тебе за заботу, доброту,
+        поддержку и за то, что ты всегда рядом.
 
-        May every day bring you joy, smiles,
-        lovely surprises, and countless reasons
-        to be happy!
+        Пусть каждый день приносит тебе радость,
+        улыбки, приятные сюрпризы и много
+        поводов быть счастливой!
 
         <br><br>
 
-        <strong>I love you so much!</strong>
+        <strong>Я тебя очень люблю!</strong>
         <span class="heart">♥</span>
     </p>
 
     <div class="buttons">
+
         <button onclick="showNote(0)">
-            🌷 Click the Flower
+            🌷 Нажми на цветочек
         </button>
 
         <button class="secondary" onclick="showNote(1)">
-            💌 Another Wish
+            💌 Ещё одно пожелание
         </button>
 
         <button class="secondary" onclick="showNote(2)">
-            ❤️ Secret Message
+            ❤️ Секретное послание
         </button>
+
     </div>
 
     <div id="note"></div>
 
     <footer>
-        With love, for the best mom
+        С любовью, для самой лучшей мамы
         <span class="heart">♥</span>
     </footer>
 
@@ -237,18 +233,23 @@ footer {
 <script>
 
 const notes = [
-    "May the most beautiful flowers always bloom in your life. You deserve all the wonderful things! 🌹🌼",
 
-    "I wish you good health, fulfilled dreams, sunny days, and plenty of time for yourself. ☀️",
+    "Пусть в твоей жизни всегда цветут самые красивые цветы, а на душе будет тепло и спокойно. Ты заслуживаешь всего самого прекрасного! 🌹🌼",
 
-    "Mom, you are the closest person to my heart. Thank you for every kind word, every hug, and your big heart. I love you so, so much! 💖"
+    "Желаю тебе крепкого здоровья, исполнения желаний, солнечных дней и побольше времени для себя. Пусть улыбка никогда не исчезает с твоего лица! ☀️",
+
+    "Мамочка, ты самый родной человек! Спасибо за каждое доброе слово, за объятия и за твоё большое сердце. Я очень-очень тебя люблю! 💖"
+
 ];
 
 function showNote(index) {
+
     const box = document.getElementById("note");
 
     box.innerHTML = notes[index];
+
     box.style.display = "block";
+
 }
 
 </script>
